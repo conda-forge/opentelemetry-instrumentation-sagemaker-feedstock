@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: opentelemetry-instrumentation-sagemaker
-  version: "0.63.1"
+  version: "0.64.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/opentelemetry_instrumentation_sagemaker-${{ version }}.tar.gz
-  sha256: c19f7220b124519300d3042c35acc06469fe996bc164987fbbcfa87492a12606
+  sha256: 1a46d27d82ee29c7351b6bde888b82cd5afb66a10f58e7093a9fb710c4a0cd94
 
 build:
   number: 0
